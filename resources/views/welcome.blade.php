@@ -14,7 +14,7 @@
     <div class="absolute inset-0 bg-slate-950/30"></div>
     <div class="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-900"></div>
 
-    <!-- Content Katikati (imepanda juu kidogo kwa sababu ya header) -->
+    <!-- Content Katikati -->
     <div class="relative z-10 text-center px-4 max-w-3xl mx-auto py-8 md:py-0">
         
         <p class="text-xs md:text-sm tracking-[0.25em] text-amber-400 uppercase font-bold mb-3 drop-shadow-lg">
@@ -46,15 +46,15 @@
             </a>
         </div>
 
-        <!-- Fungu la Siku (Kubwa zaidi kwenye simu) -->
-        <div class="max-w-lg mx-auto border-t border-white/20 pt-6">
+        <!-- Fungu la Siku (Kubwa zaidi + Bold) -->
+        <div class="max-w-xl mx-auto border-t border-white/20 pt-6">
             @if(isset($fungu) && $fungu)
-                <p class="font-orpheus italic text-xl md:text-2xl text-white leading-relaxed mb-2 drop-shadow-lg">
+                <p class="font-orpheus italic font-bold text-2xl md:text-3xl text-white leading-relaxed mb-2 drop-shadow-lg">
                     "{{ $fungu->verse }}"
                 </p>
                 <p class="text-xs md:text-sm tracking-widest text-amber-300 uppercase drop-shadow">{{ $fungu->title }}</p>
             @else
-                <p class="font-orpheus italic text-xl md:text-2xl text-white leading-relaxed mb-2 drop-shadow-lg">
+                <p class="font-orpheus italic font-bold text-2xl md:text-3xl text-white leading-relaxed mb-2 drop-shadow-lg">
                     "Wakamkosa mwili wake, wakaja wakisema kwamba wameona malaika walioonekana kwao, wakasema yu hai."
                 </p>
                 <p class="text-xs md:text-sm tracking-widest text-amber-300 uppercase drop-shadow">Luka 24:23</p>
