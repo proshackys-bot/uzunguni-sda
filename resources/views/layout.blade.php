@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Uzunguni SDA Church')</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
         .font-serif { font-family: 'Playfair Display', serif; }
@@ -15,6 +15,10 @@
             letter-spacing: 0.06em;
             text-transform: uppercase;
             line-height: 1;
+        }
+        .font-orpheus {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
         }
 
         /* Hamburger lines animation */
@@ -44,15 +48,15 @@
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between">
 
-    <!-- Header/Navbar -->
+    <!-- Header/Navbar (imeshushwa kwa pt-3 pb-3 na imepunguzwa) -->
     <header class="w-full fixed top-0 left-0 right-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/70">
-        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between relative">
+        <div class="max-w-6xl mx-auto px-4 py-4 md:py-5 flex items-center justify-between relative">
             
             <!-- KUSHOTO: Logo + Jina -->
             <a href="{{ route('home') }}" class="flex items-center gap-2">
                 <img src="{{ asset('images/sda-logo.jpg') }}" alt="Uzunguni SDA Logo"
-                     class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-amber-500/80 shadow-lg">
-                <span class="brand-title text-2xl md:text-4xl text-amber-400 drop-shadow-lg">
+                     class="w-12 h-12 md:w-16 md:h-16 rounded-full object-cover border-2 border-amber-500/80 shadow-lg">
+                <span class="brand-title text-xl md:text-4xl text-amber-400 drop-shadow-lg">
                     Uzunguni SDA
                 </span>
             </a>
@@ -80,7 +84,8 @@
         </div>
     </header>
 
-    <div class="h-20"></div>
+    <!-- Spacer ndogo kwa sababu header ni fixed -->
+    <div class="h-16 md:h-20"></div>
 
     <!-- Main Content -->
     <main class="flex-grow w-full">
@@ -92,7 +97,7 @@
         @yield('content')
     </main>
 
-    <!-- ============ BELL NOTIFICATION BUTTON (imesogezwa kulia zaidi) ============ -->
+    <!-- ============ BELL NOTIFICATION BUTTON ============ -->
     <div class="fixed bottom-8 left-28 z-50">
         <button id="bellBtn" title="Washa notifications"
                 class="bg-slate-800/80 p-4 rounded-full border border-slate-700 text-white shadow-lg hover:bg-slate-700 transition relative">
@@ -107,7 +112,7 @@
         </div>
     </div>
 
-    <!-- ============ WHATSAPP FLOATING BUTTON (imesogezwa kushoto, size imepunguzwa) ============ -->
+    <!-- ============ WHATSAPP FLOATING BUTTON ============ -->
     <a href="https://wa.me/255628014326" target="_blank" class="fixed bottom-8 right-28 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-lg transition flex items-center justify-center">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
     </a>
@@ -141,7 +146,6 @@
             }
         });
 
-        // Notification (Bell)
         const bellBtn = document.getElementById('bellBtn');
         const bellDot = document.getElementById('bellDot');
         const bellTooltip = document.getElementById('bellTooltip');
