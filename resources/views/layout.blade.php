@@ -4,8 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Uzunguni SDA Church')</title>
+
+    <!-- ============ SEO META TAGS ============ -->
+    <meta name="description" content="Uzunguni SDA Church - Nyumba ya Imani, Tumaini na Amani. Tovuti rasmi ya kanisa la Uzunguni SDA. Matangazo, maombi, kalenda ya matukio, na zaidi.">
+    <meta name="keywords" content="Uzunguni SDA, SDA Church Tanzania, kanisa la Uzunguni, matangazo ya kanisa, maombi, sabato, ibada, Seventh Day Adventist">
+    <meta name="author" content="Uzunguni SDA Church">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (kwa WhatsApp/Facebook share) -->
+    <meta property="og:title" content="Uzunguni SDA Church">
+    <meta property="og:description" content="Nyumba ya Imani, Tumaini na Amani. Karibu Uzunguni SDA.">
+    <meta property="og:image" content="{{ asset('images/sda-logo.jpg') }}">
+    <meta property="og:url" content="{{ url()->current() }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Uzunguni SDA Church">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Uzunguni SDA Church">
+    <meta name="twitter:description" content="Nyumba ya Imani, Tumaini na Amani.">
+    <meta name="twitter:image" content="{{ asset('images/sda-logo.jpg') }}">
+
+    <!-- ============ FONTS & TAILWIND ============ -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+    
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
         .font-serif { font-family: 'Playfair Display', serif; }
@@ -48,7 +71,7 @@
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between">
 
-    <!-- Header/Navbar (imeshushwa kwa pt-3 pb-3 na imepunguzwa) -->
+    <!-- Header/Navbar -->
     <header class="w-full fixed top-0 left-0 right-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/70">
         <div class="max-w-6xl mx-auto px-4 py-4 md:py-5 flex items-center justify-between relative">
             
@@ -84,7 +107,7 @@
         </div>
     </header>
 
-    <!-- Spacer ndogo kwa sababu header ni fixed -->
+    <!-- Spacer kwa sababu header ni fixed -->
     <div class="h-16 md:h-20"></div>
 
     <!-- Main Content -->

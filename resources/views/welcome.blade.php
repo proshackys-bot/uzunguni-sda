@@ -17,18 +17,15 @@
     <!-- Content Katikati -->
     <div class="relative z-10 text-center px-4 max-w-3xl mx-auto py-8 md:py-0">
         
-        <p class="text-xs md:text-sm tracking-[0.25em] text-amber-400 uppercase font-bold mb-3 drop-shadow-lg">
-            Usikate Tamaa
-        </p>
+        
+    
 
         <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight mb-6 text-white drop-shadow-2xl">
             Karibu Uzunguni SDA<br>
-            <span class="text-slate-200">Nyumba ya Imani, Tumaini na Amani</span>
+            <span class="text-slate-200">Mungu huyafanya Mambo yote, Kuwa Mapya</span>
         </h1>
 
-        <p class="text-slate-100 text-base md:text-lg mb-8 max-w-xl mx-auto font-light drop-shadow-lg">
-            Mweleze Mungu kilicho moyoni. Tutafurahi kuomba pamoja nawe na kukusaidia ushike ahadi zake.
-        </p>
+        
 
         <!-- Vitufe -->
         <div class="flex justify-center items-center space-x-4 mb-10">
