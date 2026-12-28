@@ -11,7 +11,7 @@
         <div class="text-center mb-10">
             <p class="text-xs tracking-[0.2em] text-amber-400 uppercase font-semibold mb-2">Matangazo ya Kanisa</p>
             <h2 class="font-serif text-3xl md:text-4xl font-bold text-white">Ratiba na Matangazo</h2>
-            <p class="text-sm text-slate-400 mt-2">Ratiba za ibada, Sabato maalum, na matukio yanayochapishwa na uongozi wa kanisa.</p>
+        
         </div>
 
         <!-- JEDWALI LA RATIBA YA IBADA -->
@@ -29,22 +29,18 @@
                     <tr class="hover:bg-slate-700/30">
                         <td class="py-3 px-4 font-semibold text-white">Jumamosi (Sabato)</td>
                         <td class="py-3 px-4 text-slate-300">Sabbath School & Ibada Kuu</td>
-                        <td class="py-3 px-4 text-amber-300">09:00 – 13:00</td>
+                        <td class="py-3 px-4 text-amber-300">09:00 – 18:30</td>
                     </tr>
-                    <tr class="hover:bg-slate-700/30">
-                        <td class="py-3 px-4 font-semibold text-white">Jumapili</td>
-                        <td class="py-3 px-4 text-slate-300">Ibada ya Vijana / Uinjilisti</td>
-                        <td class="py-3 px-4 text-amber-300">16:00 – 18:00</td>
-                    </tr>
+                    
                     <tr class="hover:bg-slate-700/30">
                         <td class="py-3 px-4 font-semibold text-white">Jumatano</td>
-                        <td class="py-3 px-4 text-slate-300">Maombi ya Wiki</td>
-                        <td class="py-3 px-4 text-amber-300">17:00 – 19:00</td>
+                        <td class="py-3 px-4 text-slate-300">Maombi</td>
+                        <td class="py-3 px-4 text-amber-300">6:30 – 7:00</td>
                     </tr>
                     <tr class="hover:bg-slate-700/30">
                         <td class="py-3 px-4 font-semibold text-white">Ijumaa</td>
-                        <td class="py-3 px-4 text-slate-300">Maombi ya Ijumaa</td>
-                        <td class="py-3 px-4 text-amber-300">18:00 – 19:30</td>
+                        <td class="py-3 px-4 text-slate-300">Kufungua Sabato</td>
+                        <td class="py-3 px-4 text-amber-300">18:00 – 18:30</td>
                     </tr>
                 </tbody>
             </table>
